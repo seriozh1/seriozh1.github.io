@@ -17,6 +17,12 @@
 
 {{ template "_internal/google_analytics.html" . }}
 
+{{/* Cloudflare Web Analytics (cookie-free visitor counts, dashboard: Cloudflare > Analytics > Web analytics).
+     Only on the deployed site, so local previews are not counted. */}}
+{{ if hugo.IsProduction }}
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f1d2d97d312a40bf9fa839b40d99c108"}'></script>
+{{ end }}
+
 {{ $css := resources.Match "css/*.css" }}
 {{ range $css }}
   {{ $styles := . | minify | fingerprint }}
