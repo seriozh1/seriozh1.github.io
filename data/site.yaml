@@ -21,8 +21,6 @@ photo_hover:
     - "> ice probe ... clear"
     - "> matrix link . 99.8%"
 
-location: "Helsinki, Finland"
-
 links:
   - { name: "Email", url: "mailto:contact@sergeismirnov.com", icon: "mail" }
   - { name: "LinkedIn", url: "https://www.linkedin.com/in/seriozh1/", icon: "linkedin" }
@@ -33,14 +31,14 @@ links:
 bio:
   - heading: "about"
     text:
-      - "I'm a Research Scientist at [Cedar Research](https://cedarresearch.org) and a PhD student at the [University of Helsinki](https://www.helsinki.fi/en) (advised by [Prof. Giulio Jacucci](https://scholar.google.com/citations?user=cmpzu9sAAAAJ&hl=en))."
+      - "I'm a Research Scientist at [Cedar Research](https://cedarresearch.org) and Co-founder of [AI Character Institute](https://characterinstitute.ai/); PhD student at the [University of Helsinki](https://www.helsinki.fi/en) (advised by [Prof. Giulio Jacucci](https://scholar.google.com/citations?user=cmpzu9sAAAAJ&hl=en))."
       - "I work on AI character evaluation. As models gain autonomy and grow harder to monitor, their character becomes a key lever for safety. I measure the character and values of frontier models, test whether they predict misaligned behavior such as deception, and stress-test them under pressure."
   - heading: "previously"
     text:
       - "AI safety fellow at [SPAR](https://sparai.org/) and [MARS](https://www.cambridgeaisafety.org/mars), ARENA-based bootcamp ([FAEB](https://www.tutke.org/en/finnish-alignment-engineering-bootcamp)), and 5+ years in production ML, most recently as founding AI engineer at [SMEY.AI](https://www.smey.cc/)."
   - heading: "in my free time"
     text:
-      - "I train in [calisthenics](https://youtube.com/shorts/PF2td_P18kw) for competitions, swim (Candidate for Master of Sport), play [chess](https://lichess.org/@/seriozh1) and read science fiction and dystopias (my favorite is [Neuromancer](https://en.wikipedia.org/wiki/Neuromancer), as you might guess from this website's style)."
+      - "I train in [calisthenics](https://youtube.com/shorts/6zeVHlq0Uho) for competitions, swim (CM), play [chess](https://lichess.org/@/seriozh1) and read science fiction and dystopias (my favorite is [Neuromancer](https://en.wikipedia.org/wiki/Neuromancer), as you might guess from this website's style)."
   - text:
       - "Open to research collaborations. If you're working on something related, feel free to reach out."
 
